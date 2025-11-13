@@ -1,0 +1,4 @@
+loguru>=0.7.3
+ollama>=0.5.4
+openai>=1.108.1
+requests>=2.32.5
